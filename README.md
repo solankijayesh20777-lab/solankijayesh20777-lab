@@ -1,6 +1,6 @@
-# Hi, I'm a Data Science Student 👋
+# Hi, I'm a Python and SQL Student 👋
 
-I'm learning how to use data to answer questions and solve real-world problems. I work with **Python** and **SQL**, and I'm growing my skills one project at a time.
+I'm learning Python and SQL and growing my skills one project at a time.
 
 ## What I'm learning
 
@@ -14,7 +14,7 @@ I'm learning how to use data to answer questions and solve real-world problems. 
 
 ## Projects
 
-I'm working on building and sharing data science projects here. Check back as I add new work!
+I'm working on building and sharing projects here. Check back as I add new work!
 
 ---
 
