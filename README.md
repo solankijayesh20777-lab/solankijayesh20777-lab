@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm a Data Science Student 👋
 
-<!--
-**solankijayesh20777-lab/solankijayesh20777-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning how to use data to answer questions and solve real-world problems. I work with **Python** and **SQL**, and I'm growing my skills one project at a time.
 
-Here are some ideas to get you started:
+## What I'm learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Data cleaning and exploratory data analysis
+- Statistics and data visualization
+- Machine learning fundamentals
+
+## Tools
+
+`Python` · `SQL`
+
+## Projects
+
+I'm working on building and sharing data science projects here. Check back as I add new work!
+
+---
+
+📫 Feel free to connect or collaborate on beginner-friendly data projects.
